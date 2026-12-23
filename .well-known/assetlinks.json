@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.englishwithprince.eschool",
+    "sha256_cert_fingerprints": [
+      "05:23:4B:CF:BB:88:BE:8C:A4:07:C5:32:C8:91:2B:2A:8B:9E:2E:72:57:B4:D2:53:33:16:2C:C8:D2:BE:F2:33"
+    ]
+  }
+}]
